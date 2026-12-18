@@ -1,4 +1,3 @@
-
 # Overview 
 
 to build basic wazuh  how to build a basic Wazuh setup for learning and experimentation.
@@ -9,10 +8,9 @@ Installing wazuh manager in vm ubuntu server and configuring wazuh archives usin
 
 # Lab Environment 
 
-VM Ubuntu server for wazuh manager 
-
-Network Configuration: 
-Use Bridged Adapter in VirtualBox to place the Ubuntu server on the same network as the host. This allows access between host and guest.
+- Hypervisor: VirtualBox
+- VM: Ubuntu Server (Wazuh manager)
+- Network: Bridged Adapter, so the VM is on the same network as the host and can be reached from it. 
 
 ## Commands Used
 
@@ -48,6 +46,14 @@ The wazuh-archives* index pattern in Discover showed 1,281 events from the manag
 
 <img width="956" height="482" alt="Screenshot 2026-12-18 132558" src="https://github.com/user-attachments/assets/a6705eae-b15c-409f-8a28-34db9e25d1eb" />
 
+## What I Learned
+- How Wazuh collects, decodes, and stores events
+- The difference between alerts and archives (archives keep all collected events)
+- How to verify ingestion end to end: config, files, then dashboard
+
+## Next Steps
+- Connect a second machine as a Wazuh agent
+- Trigger a failed SSH login and find it in the dashboard
 
 
 
