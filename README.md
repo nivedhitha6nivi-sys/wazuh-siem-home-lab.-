@@ -1,6 +1,6 @@
 # Overview 
 
-to build basic wazuh  how to build a basic Wazuh setup for learning and experimentation.
+ To build a basic Wazuh setup for learning and experimentation.
 
 # Objectives
 
