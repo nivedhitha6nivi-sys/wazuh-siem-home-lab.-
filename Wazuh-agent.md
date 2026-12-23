@@ -5,7 +5,6 @@
 - Trigger a failed SSH login and find it in the dashboard
   
 ## Lab Architecture
-## Lab Architecture
 
 ```mermaid
 flowchart LR
