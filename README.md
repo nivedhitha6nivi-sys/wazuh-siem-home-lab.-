@@ -9,7 +9,7 @@ Installing wazuh manager in vm ubuntu server and configuring wazuh archives usin
 # Lab Environment 
 
 - Hypervisor: VirtualBox
-- VM: Ubuntu Server (Wazuh manager)
+- VM: Ubuntu Server (Wazuh manager), Windows10 (Wazuh agent) 
 - Network: Bridged Adapter, so the VM is on the same network as the host and can be reached from it. 
 
 ## Commands Used
