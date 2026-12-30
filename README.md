@@ -1,12 +1,12 @@
-# Overview 
+## Overview 
 
  To build a basic Wazuh setup for learning and experimentation.
 
-# Objectives
+## Objectives
 
 Installing wazuh manager in vm ubuntu server and configuring wazuh archives using ossec.conf and restarting wazuh manager and filebeat. 
 
-# Lab Environment 
+## Lab Environment 
 
 - Hypervisor: VirtualBox
 - VM: Ubuntu Server (Wazuh manager), Windows10 (Wazuh agent) 
@@ -41,7 +41,7 @@ Index pattern created
 
 <img width="959" height="475" alt="Screenshot 2026-12-16 144733" src="https://github.com/user-attachments/assets/5d91130c-93ef-42c0-b4ea-85824457054a" />
 
-The wazuh-archives* index pattern in Discover showed 1,281 events from the manager host (agent ID 000) over 24 hours. 
+ The wazuh-archives* index pattern in Discover showed 1,281 events from the manager host (agent ID 000) over 24 hours. 
 
 
 <img width="956" height="482" alt="Screenshot 2026-12-18 132558" src="https://github.com/user-attachments/assets/a6705eae-b15c-409f-8a28-34db9e25d1eb" />
