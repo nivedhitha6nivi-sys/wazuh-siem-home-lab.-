@@ -14,15 +14,15 @@ to re-enroll the agent:
 ```bash 
 notepad "C:\Program Files (x86)\ossec-agent\ossec.conf" 
 ````
-3. Change line 11 to the correct ip address 
+2. Change line 11 to the correct ip address 
 ```bash 
 <address>192.168.0.4</address> 
 ````
-5. Restart the agent
+3. Restart the agent
 ```bash 
 Restart-Service -Name WazuhSvc 
 ``` 
-7. Confirm the change
+4. Confirm the change
 ```bash 
 Select-String -Path "C:\Program Files (x86)\ossec-agent\ossec.conf" -Pattern "<address>" 
 ``` 
