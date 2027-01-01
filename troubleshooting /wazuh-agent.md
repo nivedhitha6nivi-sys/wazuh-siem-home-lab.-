@@ -5,7 +5,7 @@
 to re-enroll the agent: 
 
 ```bash 
-& "C:\Program Files (x86)\ossec-agent\agent-auth.exe" -m 192.168.0.13 -A WinDows10 
+& "C:\Program Files (x86)\ossec-agent\agent-auth.exe" -m <WAZUH_MANAGER_IP> -A WinDows10 
 
 ````
 <img width="612" height="389" alt="Screenshot 2026-12-23 135653" src="https://github.com/user-attachments/assets/d55da084-0759-40a3-9e49-3556b7cad97f" /> 
@@ -16,7 +16,7 @@ notepad "C:\Program Files (x86)\ossec-agent\ossec.conf"
 ````
 2. Change line 11 to the correct ip address 
 ```bash 
-<address>192.168.0.4</address> 
+<address>WAZUH_MANAGER_IP</address> 
 ````
 3. Restart the agent
 ```bash 
